@@ -1,4 +1,3 @@
-<h1>Overview</h1>
 <p>The Air C2 COP template demonstrates how the ArcGIS Platform can be used to create maps and apps for an Air Operations Officer to maintain a common operating picture for command and control.</p>	
 <p>This template illustrates how you can:</p>
 <ul>
