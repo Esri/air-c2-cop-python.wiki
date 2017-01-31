@@ -7,6 +7,7 @@
 * [[Publish 2D|https://github.com/Esri/air-c2-cop-python/wiki/Publish-2D-Services]]
 * [[Publish 3D|https://github.com/Esri/air-c2-cop-python/wiki/Publish-3D-Services]]
 * [[Publish Weather|https://github.com/Esri/air-c2-cop-python/wiki/Publish-Weather-Services]]
+
 ## Configure GeoEvent
 * [[Data Stores|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Data-Stores]]
 * [[Event Definitions|https://github.com/Esri/air-c2-cop-python/wiki/Configure-GeoEvent-Definitions]]
@@ -15,4 +16,4 @@
 * [[Outputs|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Outputs]]
 * [[GeoEvent Simulator|https://github.com/Esri/air-c2-cop-python/wiki/Configure-GeoEvent-Simulator]]
 * [[Civilian Air Tracks|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Civilian-Services]]
-* [[MilitaryAir Tracks|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Military-Services]]
+* [[Military Air Tracks|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Military-Services]]
