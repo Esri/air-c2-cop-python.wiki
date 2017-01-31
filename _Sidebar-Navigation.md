@@ -25,3 +25,7 @@
 * [[Dashboards|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Inputs]]
 * [[Operations Briefs|https://github.com/Esri/air-c2-cop-python/wiki/Configure-Outputs]]
 * [[Configure Portal|https://github.com/Esri/air-c2-cop-python/wiki/Configure-GeoEvent-Simulator]]
+
+# Workflows
+
+# Resources
