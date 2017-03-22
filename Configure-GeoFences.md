@@ -59,7 +59,7 @@
 				</tr>
 				</tbody>
 			</table>
-			<li>Import GeoFences from the 2DRangeDomes feature service. Use the following table to configure the GeoFences:</li>
+  <li>Import GeoFences from the 2DRangeDomes feature service. Use the following table to configure the GeoFences:</li>
 			<table class="bordered stripe lined-columns lined-rows">
 				<thead>
 					<tr>
@@ -119,8 +119,9 @@
 				</tbody>
 			</table>
 			
-			<li>Set up range Dome Synchronization Rules. Use the following table to configure synchronization rules for threat domes.</li>
-						<table class="bordered stripe lined-columns lined-rows">
+  <li>Set up range Dome Synchronization Rules. Use the following table to configure synchronization rules for threat domes.</li>
+
+<table class="bordered stripe lined-columns lined-rows">
 				<thead>
 					<tr>
 						<td>Field</td>
